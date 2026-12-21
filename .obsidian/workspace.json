@@ -1,0 +1,225 @@
+{
+  "main": {
+    "id": "9ee9a371223bdeca",
+    "type": "split",
+    "children": [
+      {
+        "id": "72c88c1cfa2b40c0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5dfc8fde04417a56",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01 Mathematical Foundations/Automatic Differentiation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Automatic Differentiation"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "92e112f095fb938a",
+    "type": "split",
+    "children": [
+      {
+        "id": "a06463e0099b23f9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "03e4b01e71e256af",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "374a63e4c07648bd",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7b7ce3e7138e3885",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e4a91642f90d7993",
+    "type": "split",
+    "children": [
+      {
+        "id": "010122210b156680",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a1499c2c0a8dc3c6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "b05f9dd44365d7b3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "5a980e3190d6f572",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "048713215117f6c9",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "ef04bb4093a141b3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "5dfc8fde04417a56",
+  "lastOpenFiles": [
+    "16 Systems and MLOps/Efficient Data Loading.md",
+    "16 Systems and MLOps/Distributed Training Communication.md",
+    "16 Systems and MLOps/ZeRO and FSDP.md",
+    "16 Systems and MLOps/Model Pipeline and Tensor Parallelism.md",
+    "16 Systems and MLOps/Data Parallelism.md",
+    "16 Systems and MLOps/Training Cost and Compute Estimation.md",
+    "16 Systems and MLOps/Gradient Checkpointing and Memory Accounting.md",
+    "16 Systems and MLOps/Mixed Precision Training.md",
+    "16 Systems and MLOps/Roofline Model.md",
+    "16 Systems and MLOps/GPU Architecture and Performance Basics.md",
+    "15 Trustworthy ML/AI Safety and Alignment Basics.md",
+    "15 Trustworthy ML/Differential Privacy.md",
+    "15 Trustworthy ML/Privacy Attacks.md",
+    "15 Trustworthy ML/Bias Mitigation.md",
+    "15 Trustworthy ML/Fairness Definitions and Metrics.md",
+    "15 Trustworthy ML/Data Poisoning and Backdoors.md",
+    "15 Trustworthy ML/Adversarial Training and Certified Robustness.md",
+    "15 Trustworthy ML/Adversarial Examples.md",
+    "15 Trustworthy ML/Out-of-Distribution Detection.md",
+    "15 Trustworthy ML/Conformal Prediction.md",
+    "15 Trustworthy ML/Uncertainty Quantification.md",
+    "15 Trustworthy ML/Concept-Based Explanations.md",
+    "15 Trustworthy ML/sed8vg0yD",
+    "15 Trustworthy ML/Mechanistic Interpretability.md",
+    "15 Trustworthy ML/Attention as Explanation Debate.md",
+    "15 Trustworthy ML/Gradient-Based Attribution.md",
+    "15 Trustworthy ML/SHAP and Shapley Values.md",
+    "10 Reinforcement Learning/sedafcrjd",
+    "00 Meta/sedl2EWUQ",
+    "00 Meta/sedwricF1",
+    "00 Meta/sedHo0vZL",
+    "00 Meta/sedIW2rXZ",
+    "00 Meta/sedtrmeh6",
+    "00 Meta/sedWCdeRL"
+  ]
+}
